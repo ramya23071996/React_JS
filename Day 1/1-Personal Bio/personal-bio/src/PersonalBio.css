@@ -1,0 +1,18 @@
+.bio-container {
+  border: 2px solid #f75d5d;
+  padding: 20px;
+  width: 300px;
+  margin: 20px auto;
+  text-align: center;
+  background-color: #fcf96d;
+  border-radius: 10px;
+}
+
+.bio-container h1 {
+  color: #459483;
+}
+
+.bio-container p {
+  font-size: 16px;
+  color: #7b3081;
+}
